@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chỉnh sửa bài viết - Editorial Curator</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" />
+    <link rel="stylesheet" href="edit-post.css" />
+</head>
+
+<script src="edit-post.js"></script>
+
+<body>
+    <header class="page-header">
+        <div class="header-brand">
+            <div class="brand-icon">EC</div>
+            <div>
+                <span class="brand-label">Editorial Curator</span>
+            </div>
+        </div>
+        <nav class="header-nav">
+            <a href="#">Dashboard</a>
+            <a href="#" class="active">Posts</a>
+            <a href="#">Media</a>
+        </nav>
+        <div class="header-actions">
+            <div class="topbar-search">
+
+                <input type="text" placeholder="Search content" />
+            </div>
+            <nav class="header-nav">
+                <a href="#">notification</a>
+                <a href="#">setting</a>
+            </nav>
+            <div class="divider">
+                <button class="avatar-btn"><img
+                        src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=64&q=80"
+                        alt="User avatar" />
+                </button>
+            </div>
+
+        </div>
+    </header>
+    <div class="dashboard">
+        <aside class="sidebar">
+            <div class="workspace-panel">
+                <span class="workspace-label">WORKSPACE</span>
+                <h2>Editorial Team</h2>
+            </div>
+            <div class="nav-section">
+                <div class="nav-item active"><i class="bi bi-pencil-square"></i>article Posts</div>
+                <div class="nav-item"><i class="bi bi-bar-chart-line"></i>leaderboard Analytics</div>
+                <div class="nav-item"><i class="bi bi-people"></i>group Accounts</div>
+            </div>
+            <div class="sidebar-bottom">
+                <a href="#"><i class="bi bi-question-circle"></i>help</a>
+            </div>
+        </aside>
+        <main class="main">
+            <div class="editor-panel-header">
+                <div>
+                    <h1>Chỉnh sửa bài viết</h1>
+                    <p>Cập nhật nội dung và xuất bản phiên bản mới nhất</p>
+                </div>
+                <div class="editor-panel-actions">
+                    <button type="button" class="btn-secondary">Hủy</button>
+                    <button type="button" class="btn-primary" id="updatePostBtn">
+                        Cập nhật
+                    </button>
+                </div>
+            </div>
+
+            <section class="editor-panel">
+
+
+                <div class="editor-grid">
+                    <div class="left-column">
+                        <div class="left-column-content">
+                            <div class="section-card">
+                                <div class="section-heading">Tiêu đề bài viết</div>
+                                <input id="titleInput" type="text" value="" />
+                            </div>
+                            <div class="section-row">
+                                <div class="section-card small-card">
+                                    <div class="section-heading">Đường dẫn (Slug)</div>
+                                    <input type="text" value="xu-huong-thiet-ke-giao-dien-2024" />
+                                </div>
+                                <div class="section-card small-card">
+                                    <div class="section-heading">Chuyên mục</div>
+                                    <select>
+                                        <option>THIẾT KẾ UI/UX</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="section-card">
+                                <div class="section-heading">Mô tả ngắn</div>
+                                <textarea id="descInput" rows="3">Tóm tắt nội dung chính của bài viết...</textarea>
+                            </div>
+                            <div class="section-card rich-text-card">
+                                <div class="editor-connent-header">
+                                    <div class="section-heading">Nội dung bài viết</div>
+                                    <div class="editor-toolbar">
+                                        <button>format_bold</button>
+                                        <button>format_italic</button>
+                                        <button>link</button>
+                                        <button>image</button>
+                                    </div>
+                                </div>
+
+                                <textarea rows="8"></textarea>
+
+                            </div>
+                        </div>
+                        <div class="section-card notification-card">
+                            <div class="section-heading">Phát hành mạng xã hội</div>
+                            <div class="notify-list">
+
+                                <!-- X -->
+                                <div class="notify-item">
+                                    <div class="notify-avatar">X</div>
+                                    <div class="notify-detail">
+                                        <div class="notify-name">X (Twitter)</div>
+                                        <div class="notify-sub">Social Platform</div>
+                                    </div>
+                                    <div class="notify-meta">ngày tạo 12/11/2006</div>
+
+                                </div>
+
+                                <!-- LinkedIn -->
+                                <div class="notify-item">
+                                    <div class="notify-avatar">in</div>
+                                    <div class="notify-detail">
+                                        <div class="notify-name">LinkedIn</div>
+                                        <div class="notify-sub">Professional Network</div>
+                                    </div>
+                                    <div class="notify-meta">ngày tạo 12/11/2006</div>
+
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+
+                    <aside class="right-column">
+                        <div class="widget-card">
+                            <div class="widget-top">
+                                <span class="widget-label">publish</span>
+                                <span class="widget-title">Trạng thái & Lịch trình</span>
+                            </div>
+                            <div class="widget-body">
+                                <label>Trạng thái</label>
+                                <select>
+                                    <option>Published (Đã xuất bản)</option>
+                                </select>
+                                <label>Loại bài viết</label>
+                                <select>
+                                    <option>Standard (Tiêu chuẩn)</option>
+                                </select>
+                                <label>Ngày hiển thị</label>
+                                <input type="datetime-local" />
+                                <label>Ngày hiển thị tùy chọn</label>
+                                <input type="text" placeholder="mm/dd/yyyy, --:--" />
+                            </div>
+                        </div>
+                        <div class="widget-card image-card">
+                            <div class="widget-top">
+                                <span class="widget-label">image</span>
+                                <span class="widget-title">Hình ảnh & Media</span>
+                            </div>
+
+                            <div class="widget-body">
+
+                                <div class="media-preview" id="mainPreview">
+                                    <img src="https://images.unsplash.com/photo-1465101046530-73398c7f28ca?auto=format&fit=crop&w=400&q=80"
+                                        alt="media preview" />
+                                </div>
+
+                                <label class="alt-label">Alt text cho hình ảnh</label>
+                                <input type="text" class="alt-input" placeholder="Nhập mô tả hình ảnh..." />
+
+                                <div class="thumb-row" id="thumbRow">
+                                    <button type="button" id="addMediaBtn" class="thumb-add">
+                                        <input type="file" id="mediaInput" accept="image/*,video/*" multiple hidden />
+                                        <i class="bi bi-plus-lg"></i>
+                                        <span>Thêm</span>
+                                    </button>
+                                </div>
+
+                            </div>
+                        </div>
+                        <div class="widget-card seo-card">
+                            <div class="widget-top">
+                                <span class="widget-label">search</span>
+                                <span class="widget-title">Cấu hình SEO</span>
+                            </div>
+                            <div class="widget-body">
+                                <label>Meta title</label>
+                                <input type="text" />
+                                <label>Meta description</label>
+                                <textarea
+                                    rows="3">Khám phá các xu hướng thiết kế giao diện 2024 và cách Editorial Curator định hình tương lai.</textarea>
+                                <label>Keywords</label>
+                                <input type="text" />
+                            </div>
+                        </div>
+                        <div class="widget-card tags-card">
+                            <div class="widget-top">
+                                <span class="widget-label">label</span>
+                                <span class="widget-title">Thẻ (Tags)</span>
+                            </div>
+                            <div class="widget-body tags-body">
+                                <input type="text" placeholder="Thêm tag mới..." />
+                                <div class="tag-list">
+                                    <span class="tag">Design close</span>
+                                    <span class="tag">UI/UX close</span>
+                                    <span class="tag">Technology close</span>
+                                </div>
+                            </div>
+                        </div>
+                    </aside>
+                </div>
+            </section>
+        </main>
+    </div>
+    <div class="footer-bar">
+        <div class="footer-left">
+            © 2024 EDITORIAL CURATOR
+        </div>
+
+        <div class="footer-center">
+            <a href="#">PRIVACY POLICY</a>
+            <a href="#">TERMS OF SERVICE</a>
+        </div>
+
+        <div class="footer-right">
+            <span class="draft">Bản nháp</span>
+            <button class="btn-update">Cập nhật ngay</button>
+        </div>
+    </div>
+
+
+    <!-- Social Share Modal -->
+    <div id="socialModal" class="modal hidden">
+        <div class="modal-content">
+            <h3>Chọn mạng xã hội để đăng</h3>
+
+            <label>
+                <input type="checkbox" id="shareX" />
+                Đăng lên X (Twitter)
+            </label>
+
+            <label>
+                <input type="checkbox" id="shareLinkedin" />
+                Đăng lên LinkedIn
+            </label>
+
+            <div class="modal-actions">
+                <button id="cancelShare">Hủy</button>
+                <button id="confirmShare">Xác nhận đăng</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="edit-post.js"></script>
+</body>
+
+</html>
